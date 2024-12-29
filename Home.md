@@ -6,4 +6,4 @@ VERY BIG and precalculated
 
 Superimposed to allow calculation principle as [Napier's bones](https://en.wikipedia.org/wiki/Napier%27s_bones) calculations.
 
-* 3d virtual space of virtual visually progressing 3d functions  or  planes of 2d functions (2d calculations is almost another story compring with 3d)
+* 3d virtual space of virtual visually progressing 3d functions  or  planes of 2d functions (2d calculations is almost another story comparing with 3d)
