@@ -5,5 +5,5 @@ Description of function routes, its development process
 * Number spaces
 * Functional spaces
 
-Superimposed to allow calculation principle as Napier bones calculations.
+Superimposed to allow calculation principle as [Napier's bones](https://en.wikipedia.org/wiki/Napier%27s_bones) calculations.
 
