@@ -1,7 +1,9 @@
 ### Description:
 
 That method suppose to allow VERY BIG number calculations on precalculation basis as Napier's bones does.
-Main bottleneck are memory load and precalculation of Base set of functions
+Main bottleneck are memory load and precalculation of Base set of functions.
+I suppose coin mining data senters with they superior calculation power can help here.
+(though some specific software got to be developed first to allow that)
 
 VERY BIG and precalculated
 * Number 2d & 3d spaces
