@@ -1,7 +1,7 @@
 ### Description:
 
 VERY BIG and precalculated
-* 2d & 3d Number spaces
+* 2d & 3d [Number](https://en.wikipedia.org/wiki/Number) spaces
 * 2d & 3d [Functional](https://en.wikipedia.org/wiki/Function_(mathematics)) spaces
 
 Superimposed to allow calculation principle as [Napier's bones](https://en.wikipedia.org/wiki/Napier%27s_bones) calculations.
