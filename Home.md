@@ -6,8 +6,8 @@
 * Some not to complicated specific software got to be developed first to allow that.
 
 VERY BIG and precalculated
-* Number 2d & 3d spaces
-* Functional 2d & 3d spaces
+* 2d & 3d Number spaces
+* 2d & 3d Functional spaces
 
 Superimposed to allow calculation principle as [Napier's bones](https://en.wikipedia.org/wiki/Napier%27s_bones) calculations.
 
