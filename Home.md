@@ -1,7 +1,7 @@
 ### Description:
 
 That method suppose to allow VERY BIG number calculations on precalculation basis as Napier's bones does.
-Main bottleneck are memory load 
+Main bottleneck are memory load and precalculation of Base set of functions
 
 VERY BIG and precalculated
 * Number 2d & 3d spaces
